@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent">
-
-    <!-- This layout is no longer used because MainActivity now uses Jetpack Compose.
-         It is kept as an empty placeholder to avoid resource build errors. -->
-
-</FrameLayout>
